@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fff7f4"/>
+  <circle cx="960" cy="120" r="180" fill="#fff0f3"/>
+  <circle cx="180" cy="520" r="160" fill="#fffaf0"/>
+  <text x="90" y="250" fill="#7f2638" font-family="Arial, sans-serif" font-size="82" font-weight="700">Eversoft</text>
+  <text x="90" y="335" fill="#1f2933" font-family="Arial, sans-serif" font-size="48" font-weight="700">Embroidery Crafted with Love</text>
+  <text x="90" y="410" fill="#667085" font-family="Arial, sans-serif" font-size="30">Personalized embroidery for keepsakes, gifts and outfits.</text>
+  <path d="M870 330c48-98 150-98 198 0M870 250h198" fill="none" stroke="#b84a62" stroke-width="18" stroke-linecap="round"/>
+</svg>

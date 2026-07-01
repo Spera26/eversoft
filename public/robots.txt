@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eversoft.vercel.app/sitemap.xml
