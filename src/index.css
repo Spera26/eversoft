@@ -182,9 +182,9 @@ select {
 .hero-section {
   display: grid;
   min-height: 620px;
-  grid-template-columns: minmax(0, 1fr) minmax(360px, 0.82fr);
+  grid-template-columns: minmax(0, 0.92fr) minmax(390px, 0.78fr);
   align-items: center;
-  gap: 56px;
+  gap: clamp(32px, 5vw, 72px);
   border: 1px solid var(--border);
   border-radius: 8px;
   background:
@@ -220,9 +220,10 @@ select {
 }
 
 .hero-copy h1 {
-  max-width: 680px;
+  max-width: 11ch;
   margin-top: 18px;
-  font-size: clamp(3rem, 7vw, 6.6rem);
+  font-size: clamp(3.2rem, 6.4vw, 5.9rem);
+  overflow-wrap: normal;
 }
 
 .hero-copy p {
@@ -269,6 +270,7 @@ select {
   background: #ffffff;
   padding: 16px;
   box-shadow: 0 26px 70px rgba(127, 38, 56, 0.16);
+  min-width: 0;
 }
 
 .hero-image-placeholder {
@@ -1512,10 +1514,15 @@ select {
   }
 }
 
-@media (min-width: 761px) and (max-width: 1060px) {
+@media (min-width: 761px) and (max-width: 1220px) {
   .hero-section {
     grid-template-columns: 1fr;
     padding: 52px;
+  }
+
+  .hero-copy h1 {
+    max-width: 760px;
+    font-size: clamp(3.2rem, 9vw, 5.8rem);
   }
 
   .reason-grid {
