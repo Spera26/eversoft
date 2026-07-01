@@ -1,3 +1,6 @@
+import { useState } from 'react'
+import { FiMenu, FiX } from 'react-icons/fi'
+
 const menuItems = [
   { label: 'Home', to: '#home' },
   { label: 'Products', to: '#products' },
@@ -9,6 +12,8 @@ const menuItems = [
 ]
 
 function Navbar() {
+  const [isOpen, setIsOpen] = useState(false)
+
   return (
     <header className="site-header">
       <nav className="nav-container" aria-label="Primary navigation">
@@ -16,9 +21,28 @@ function Navbar() {
           Eversoft
         </a>
 
-        <div className="nav-links">
+        <button
+          type="button"
+          className="nav-toggle"
+          aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={isOpen}
+          aria-controls="primary-navigation"
+          onClick={() => setIsOpen((current) => !current)}
+        >
+          {isOpen ? <FiX aria-hidden="true" /> : <FiMenu aria-hidden="true" />}
+        </button>
+
+        <div
+          className={isOpen ? 'nav-links open' : 'nav-links'}
+          id="primary-navigation"
+        >
           {menuItems.map((item) => (
-            <a key={item.to} href={item.to} className="nav-link">
+            <a
+              key={item.to}
+              href={item.to}
+              className="nav-link"
+              onClick={() => setIsOpen(false)}
+            >
               {item.label}
             </a>
           ))}
